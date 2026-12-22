@@ -2,4 +2,7 @@
   "name": "Microsoft Graph",
   "country": "GB",
   "render_readme": true,
+  "zip_release": false,
+  "homeassistant": "2026.9.0",
+  "content_in_root": false
 }
