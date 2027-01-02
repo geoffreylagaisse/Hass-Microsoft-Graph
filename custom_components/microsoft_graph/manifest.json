@@ -14,5 +14,9 @@
   "codeowners": [
     "@jlweston", "@geoffreylagaisse"
   ],
-  "iot_class": "cloud_polling"
+  "iot_class": "cloud_polling",
+  "categories": [
+    "sensors",
+    "sensors.motion_presence"
+  ]
 }
